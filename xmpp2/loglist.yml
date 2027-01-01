@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2025 Friedrich von Never <friedrich@fornever.me>
+# SPDX-FileCopyrightText: 2025-2026 Friedrich von Never <friedrich@fornever.me>
 #
 # SPDX-License-Identifier: MIT
 
@@ -79,8 +79,9 @@
         name: loglist.postgresql
         image_name_mismatch: recreate
         image: postgres:{{ postgresql_version }}
-        published_ports:
-          - '5423'
+        published_ports: []
+        comparisons:
+          published_ports: strict
         env:
           POSTGRES_DB: loglist
           POSTGRES_USER: loglist
