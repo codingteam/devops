@@ -107,7 +107,7 @@
         image_name_mismatch: recreate
         image: codingteam/loglist:{{ loglist_version }}
         published_ports:
-          - '9000:9000'
+          - '127.0.0.1:9000:9000'
         env:
           APPLY_EVOLUTIONS_SILENTLY: 'true'
           APPROVAL_EMAIL: '{{ loglist_secrets.approval_email.name }}'

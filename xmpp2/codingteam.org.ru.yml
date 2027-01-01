@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2025 Friedrich von Never <friedrich@fornever.me>
+# SPDX-FileCopyrightText: 2025-2026 Friedrich von Never <friedrich@fornever.me>
 #
 # SPDX-License-Identifier: MIT
 
@@ -33,7 +33,7 @@
         image_name_mismatch: recreate
         image: codingteam/codingteam.org.ru:{{ codingteam_org_ru_version }}
         published_ports:
-          - '5000:5000'
+          - '127.0.0.1:5000:5000'
         restart_policy: unless-stopped
         default_host_ip: ''
         env:
